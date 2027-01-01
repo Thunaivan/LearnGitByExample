@@ -1,0 +1,9 @@
+# ignore appsettings files
+**/appsettings.json
+**/appsettings.*.json
+
+# web api files
+**/[Bb]in/
+**/[Oo]bj/
+.Vs/
+
